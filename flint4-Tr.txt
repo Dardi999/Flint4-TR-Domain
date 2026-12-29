@@ -29,7 +29,6 @@ d25xi40x97liuc.cloudfront.net
 d27xxe7juh1us6.cloudfront.net
 dmqdd6hw24ucf.cloudfront.net
 spotify.com
-*.spotify.com
 open.spotify.com
 play.spotify.com
 api.spotify.com
@@ -49,7 +48,6 @@ wg.spotify.com
 sto3.spotify.com
 speech-recognition.spotify.com
 scdn.co
-*.scdn.co
 open.scdn.co
 i.scdn.co
 o.scdn.co
@@ -73,14 +71,10 @@ seektables.scdn.co
 video-fa.scdn.co
 accounts.scdn.co
 spotifycdn.com
-*.spotifycdn.com
 spotifycdn.net
-*.spotifycdn.net
 pscdn.co
-*.pscdn.co
 audio-sp-fra2.pscdn.co
 spoti.fi
-*.spoti.fi
 spotify-everywhere.com
 spotify.link
 spotify.design
